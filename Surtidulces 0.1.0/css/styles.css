@@ -6,6 +6,7 @@
   padding-right: 1rem;
 }
 
+
 /* Header */
 .main-header {
   background: #000;
@@ -25,7 +26,7 @@
 }
 
 .nav-link-custom:hover {
-  color: #0d6efd; /* Elegí el hover más moderno */
+  color: #0d6efd;
 }
 
 /* Ajustes visuales del split button */

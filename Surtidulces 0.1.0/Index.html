@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dulceria</title>
+  <title>Surtidulces</title>
   <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- Bootstrap Icons -->
@@ -13,23 +13,117 @@
 </head>
 
 <body>
-    <header class="main-header">
-      <div class="container-limit d-flex align-items-center justify-content-between py-3">
-        <h1 class="h3 m-0">Surtidulces</h1>
-        <nav>
-          <a href="#" class="text-white me-3">Inicio</a>
-          <a href="#" class="text-white me-3">Productos</a>
-          <a href="#" class="text-white me-3">Nosotros</a>
-          <a href="#" class="text-white me-3">Contacto</a>
-        </nav>
-      </div>
-    </header>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#"><img src="https://www.dropbox.com/scl/fi/hmxosxww26hejrl236ou7/LOGO1.png?rlkey=eutpi4otxljvpn8kiwainheax&st=rf2t64zx&dl=1" alt="Logo" width="auto" height="60" class="d-inline-block align-text-top me-5">Surtidulces</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Link</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Dropdown</a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Productos</a></li>
+                    <li><a class="dropdown-item" href="#">Nosotros</a></li>
+                    <li><a class="dropdown-item" href="#">Contacto</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">FAQ</a></li>
+                </ul>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+    </nav>
 
   <!-- CONTENIDO PRINCIPAL -->
-  <main class="container-limit my-5">
-    <h2 class="fw-bold">Bienvenido a la dulcería</h2>
-    <p class="text-muted">Contenido de ejemplo...</p>
-  </main>
+  <main class="container py-5">
+    <div class="mb-4">
+        <span class="badge rounded-pill fw-semibold px-4 py-2" style="background-color: rgba(255, 68, 68, 0.1); color: #FF4444; font-size: 0.875rem;">
+            Distribuir mayorista #1 de la CEDA.
+        </span>
+    </div>
+
+    <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-8">
+            <h1 class="display-4 fw-bold text-dark lh-sm mb-3">
+                Tu proveedor de confianza en <span style="color: #FF4444;">dulces y botanas</span>
+            </h1>
+
+            <p class="lead text-secondary mb-4">
+                Más de 15 años surtiendo a negocios en toda la República Mexicana. Calidad, precio y servicio garantizado.
+            </p>
+
+            <div class="d-grid d-sm-flex gap-3 mb-5">
+                <a href="#" class="btn btn-lg px-4 py-3 fw-medium text-white shadow-sm d-flex align-items-center justify-content-center" 
+                   style="background-color: #FF4444; border: none; border-radius: 50px;">
+                    Ver Productos
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ms-2">
+                        <path d="M5 12h14"></path>
+                        <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                </a>
+
+                <a href="https://wa.me/5215541870461?text=Hola" target="_blank" 
+                   class="btn btn-lg px-4 py-3 fw-medium d-flex align-items-center justify-content-center" 
+                   style="border-radius: 50px; border: 2px solid #1a237e; color: #1a237e;">
+                    Contactar por WhatsApp
+                </a>
+            </div>
+
+            <div class="row g-4 pt-2">
+                <div class="col-12 col-sm-4 d-flex align-items-center align-items-sm-start gap-3">
+                    <div class="p-3 rounded-3 flex-shrink-0" style="background-color: rgba(77, 166, 255, 0.1);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4DA6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 6H9M20 12H9M20 18H9M4 6h.01M4 12h.01M4 18h.01"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-dark mb-0">+500 Productos</h6>
+                        <small class="text-muted">Gran variedad</small>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-4 d-flex align-items-center align-items-sm-start gap-3">
+                    <div class="p-3 rounded-3 flex-shrink-0" style="background-color: rgba(255, 68, 68, 0.1);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path>
+                            <circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle>
+                        </svg>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-dark mb-0">Envío Nacional</h6>
+                        <small class="text-muted">A toda la república</small>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-4 d-flex align-items-center align-items-sm-start gap-3">
+                    <div class="p-3 rounded-3 flex-shrink-0" style="background-color: rgba(26, 35, 126, 0.1);">
+                        <img width="24" height="24" src="https://img.icons8.com/ios-filled/50/1a237e/headphones.png" alt="headphones"/>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-dark mb-0">Atención 24/7</h6>
+                        <small class="text-muted">Siempre disponibles</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
 
   <!-- FOOTER FULL WIDTH -->
   <footer class="main-footer">
